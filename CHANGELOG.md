@@ -1,0 +1,1 @@
+- `2026-06-11` : feat: intégration des composants d'interface utilisateur
