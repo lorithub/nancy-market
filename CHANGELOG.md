@@ -1,2 +1,3 @@
 - `2026-06-11` : feat: intégration des composants d'interface utilisateur
 - `2026-06-16` : feat: intégration des composants d'interface utilisateur
+- `2026-06-20` : style: amélioration de la mise en page et du rendu responsive
