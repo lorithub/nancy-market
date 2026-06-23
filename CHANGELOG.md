@@ -4,3 +4,4 @@
 - `2026-06-21` : test: validation des cas limites et gestion des erreurs
 - `2026-06-21` : feat: amélioration de la structure des données et des modèles
 - `2026-06-21` : changement: ajustement de la validation des entrées
+- `2026-06-23` : changement: optimisation de la logique métier et du routage
