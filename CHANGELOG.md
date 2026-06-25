@@ -5,3 +5,4 @@
 - `2026-06-21` : feat: amélioration de la structure des données et des modèles
 - `2026-06-21` : changement: ajustement de la validation des entrées
 - `2026-06-23` : changement: optimisation de la logique métier et du routage
+- `2026-06-25` : documentss: mise à jour de la documentation technique et du README
