@@ -13,3 +13,4 @@
 - `2026-06-28` : style: amélioration de la mise en page et du rendu responsive
 - `2026-06-28` : changement: optimisation de la logique métier et du routage
 - `2026-06-28` : feat: amélioration de la structure des données et des modèles
+- `2026-06-29` : documentss: ajout des notes d'architecture et d'installation
