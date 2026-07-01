@@ -19,3 +19,4 @@
 - `2026-07-01` : changement: optimisation de la logique métier et du routage
 - `2026-07-01` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-07-01` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-07-01` : style: harmonisation des couleurs et de la typographie
