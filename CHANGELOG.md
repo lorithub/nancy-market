@@ -23,3 +23,4 @@
 - `2026-07-02` : changement: ajustement de la validation des entrées
 - `2026-07-02` : feat: intégration des composants d'interface utilisateur
 - `2026-07-02` : feat: intégration des composants d'interface utilisateur
+- `2026-07-02` : style: harmonisation des couleurs et de la typographie
