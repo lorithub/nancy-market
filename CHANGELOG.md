@@ -24,3 +24,4 @@
 - `2026-07-02` : feat: intégration des composants d'interface utilisateur
 - `2026-07-02` : feat: intégration des composants d'interface utilisateur
 - `2026-07-02` : style: harmonisation des couleurs et de la typographie
+- `2026-07-03` : changement: nettoyage du code et découpage des fonctions
