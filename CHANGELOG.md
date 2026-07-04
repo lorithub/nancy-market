@@ -26,3 +26,4 @@
 - `2026-07-02` : style: harmonisation des couleurs et de la typographie
 - `2026-07-03` : changement: nettoyage du code et découpage des fonctions
 - `2026-07-03` : documentss: ajout des notes d'architecture et d'installation
+- `2026-07-04` : style: amélioration de la mise en page et du rendu responsive
