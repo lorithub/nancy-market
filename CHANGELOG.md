@@ -30,3 +30,4 @@
 - `2026-07-04` : changement: ajustement de la validation des entrées
 - `2026-07-04` : changement: nettoyage du code et découpage des fonctions
 - `2026-07-04` : changement: nettoyage du code et découpage des fonctions
+- `2026-07-04` : documentss: mise à jour de la documentation technique et du README
