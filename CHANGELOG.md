@@ -32,3 +32,4 @@
 - `2026-07-04` : changement: nettoyage du code et découpage des fonctions
 - `2026-07-04` : documentss: mise à jour de la documentation technique et du README
 - `2026-07-06` : documentss: ajout des notes d'architecture et d'installation
+- `2026-07-06` : changement: optimisation de la logique métier et du routage
