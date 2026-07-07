@@ -33,3 +33,4 @@
 - `2026-07-04` : documentss: mise à jour de la documentation technique et du README
 - `2026-07-06` : documentss: ajout des notes d'architecture et d'installation
 - `2026-07-06` : changement: optimisation de la logique métier et du routage
+- `2026-07-07` : style: amélioration de la mise en page et du rendu responsive
