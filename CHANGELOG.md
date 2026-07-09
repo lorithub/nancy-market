@@ -38,3 +38,4 @@
 - `2026-07-07` : changement: optimisation de la logique métier et du routage
 - `2026-07-09` : changement: nettoyage du code et découpage des fonctions
 - `2026-07-09` : style: harmonisation des couleurs et de la typographie
+- `2026-07-09` : test: ajout et vérification des scénarios de test
