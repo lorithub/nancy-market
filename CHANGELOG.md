@@ -36,3 +36,4 @@
 - `2026-07-07` : style: amélioration de la mise en page et du rendu responsive
 - `2026-07-07` : changement: ajustement de la validation des entrées
 - `2026-07-07` : changement: optimisation de la logique métier et du routage
+- `2026-07-09` : changement: nettoyage du code et découpage des fonctions
