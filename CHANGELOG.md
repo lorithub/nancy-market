@@ -44,3 +44,4 @@
 - `2026-07-10` : feat: amélioration de la structure des données et des modèles
 - `2026-07-11` : changement: nettoyage du code et découpage des fonctions
 - `2026-07-11` : style: harmonisation des couleurs et de la typographie
+- `2026-07-11` : feat: amélioration de la structure des données et des modèles
