@@ -48,3 +48,4 @@
 - `2026-07-12` : style: amélioration de la mise en page et du rendu responsive
 - `2026-07-12` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-07-13` : changement: ajustement de la validation des entrées
+- `2026-07-13` : documentss: mise à jour de la documentation technique et du README
