@@ -47,3 +47,4 @@
 - `2026-07-11` : feat: amélioration de la structure des données et des modèles
 - `2026-07-12` : style: amélioration de la mise en page et du rendu responsive
 - `2026-07-12` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-07-13` : changement: ajustement de la validation des entrées
