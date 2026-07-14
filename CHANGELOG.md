@@ -50,3 +50,4 @@
 - `2026-07-13` : changement: ajustement de la validation des entrées
 - `2026-07-13` : documentss: mise à jour de la documentation technique et du README
 - `2026-07-13` : documentss: ajout des notes d'architecture et d'installation
+- `2026-07-14` : feat: amélioration de la structure des données et des modèles
