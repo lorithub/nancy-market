@@ -58,3 +58,4 @@
 - `2026-07-15` : feat: amélioration de la structure des données et des modèles
 - `2026-07-15` : documentss: mise à jour de la documentation technique et du README
 - `2026-07-15` : style: harmonisation des couleurs et de la typographie
+- `2026-07-15` : feat: intégration des composants d'interface utilisateur
