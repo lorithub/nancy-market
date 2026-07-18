@@ -60,3 +60,4 @@
 - `2026-07-15` : style: harmonisation des couleurs et de la typographie
 - `2026-07-15` : feat: intégration des composants d'interface utilisateur
 - `2026-07-15` : changement: nettoyage du code et découpage des fonctions
+- `2026-07-18` : documentss: ajout des notes d'architecture et d'installation
