@@ -62,3 +62,4 @@
 - `2026-07-15` : changement: nettoyage du code et découpage des fonctions
 - `2026-07-18` : documentss: ajout des notes d'architecture et d'installation
 - `2026-07-18` : style: amélioration de la mise en page et du rendu responsive
+- `2026-07-19` : documentss: ajout des notes d'architecture et d'installation
