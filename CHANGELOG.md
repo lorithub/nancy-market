@@ -67,3 +67,4 @@
 - `2026-07-19` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-07-19` : test: validation des cas limites et gestion des erreurs
 - `2026-07-20` : test: ajout et vérification des scénarios de test
+- `2026-07-20` : feat: amélioration de la structure des données et des modèles
