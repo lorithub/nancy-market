@@ -78,3 +78,4 @@
 - `2026-07-23` : test: ajout et vérification des scénarios de test
 - `2026-07-24` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-07-24` : changement: nettoyage du code et découpage des fonctions
+- `2026-07-27` : style: harmonisation des couleurs et de la typographie
