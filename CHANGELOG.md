@@ -84,3 +84,4 @@
 - `2026-07-27` : feat: intégration des composants d'interface utilisateur
 - `2026-07-28` : changement: ajustement de la validation des entrées
 - `2026-07-28` : changement: nettoyage du code et découpage des fonctions
+- `2026-07-28` : changement: optimisation de la logique métier et du routage
