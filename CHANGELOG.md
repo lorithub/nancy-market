@@ -82,3 +82,4 @@
 - `2026-07-27` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-07-27` : documentss: ajout des notes d'architecture et d'installation
 - `2026-07-27` : feat: intégration des composants d'interface utilisateur
+- `2026-07-28` : changement: ajustement de la validation des entrées
