@@ -83,3 +83,4 @@
 - `2026-07-27` : documentss: ajout des notes d'architecture et d'installation
 - `2026-07-27` : feat: intégration des composants d'interface utilisateur
 - `2026-07-28` : changement: ajustement de la validation des entrées
+- `2026-07-28` : changement: nettoyage du code et découpage des fonctions
