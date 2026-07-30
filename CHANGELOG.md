@@ -91,3 +91,4 @@
 - `2026-07-29` : feat: intégration des composants d'interface utilisateur
 - `2026-07-30` : changement: ajustement de la validation des entrées
 - `2026-07-30` : style: amélioration de la mise en page et du rendu responsive
+- `2026-07-30` : feat: intégration des composants d'interface utilisateur
