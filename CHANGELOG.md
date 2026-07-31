@@ -94,3 +94,4 @@
 - `2026-07-30` : feat: intégration des composants d'interface utilisateur
 - `2026-07-31` : documentss: mise à jour de la documentation technique et du README
 - `2026-07-31` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-07-31` : test: validation des cas limites et gestion des erreurs
