@@ -101,3 +101,4 @@
 - `2026-08-01` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-08-01` : test: ajout et vérification des scénarios de test
 - `2026-08-01` : test: ajout et vérification des scénarios de test
+- `2026-08-02` : documentss: mise à jour de la documentation technique et du README
