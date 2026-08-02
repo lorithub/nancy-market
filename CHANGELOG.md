@@ -104,3 +104,4 @@
 - `2026-08-02` : documentss: mise à jour de la documentation technique et du README
 - `2026-08-02` : changement: nettoyage du code et découpage des fonctions
 - `2026-08-02` : style: amélioration de la mise en page et du rendu responsive
+- `2026-08-02` : style: harmonisation des couleurs et de la typographie
