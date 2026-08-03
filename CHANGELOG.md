@@ -108,3 +108,4 @@
 - `2026-08-03` : test: ajout et vérification des scénarios de test
 - `2026-08-03` : style: amélioration de la mise en page et du rendu responsive
 - `2026-08-03` : style: harmonisation des couleurs et de la typographie
+- `2026-08-03` : documentss: mise à jour de la documentation technique et du README
