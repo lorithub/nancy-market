@@ -111,3 +111,4 @@
 - `2026-08-03` : documentss: mise à jour de la documentation technique et du README
 - `2026-08-03` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-08-04` : style: harmonisation des couleurs et de la typographie
+- `2026-08-04` : feat: intégration des composants d'interface utilisateur
