@@ -112,3 +112,4 @@
 - `2026-08-03` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-08-04` : style: harmonisation des couleurs et de la typographie
 - `2026-08-04` : feat: intégration des composants d'interface utilisateur
+- `2026-08-04` : changement: ajustement de la validation des entrées
