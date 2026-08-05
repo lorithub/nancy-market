@@ -113,3 +113,4 @@
 - `2026-08-04` : style: harmonisation des couleurs et de la typographie
 - `2026-08-04` : feat: intégration des composants d'interface utilisateur
 - `2026-08-04` : changement: ajustement de la validation des entrées
+- `2026-08-05` : feat: amélioration de la structure des données et des modèles
