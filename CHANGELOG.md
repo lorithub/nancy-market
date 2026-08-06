@@ -115,3 +115,4 @@
 - `2026-08-04` : changement: ajustement de la validation des entrées
 - `2026-08-05` : feat: amélioration de la structure des données et des modèles
 - `2026-08-05` : documentss: ajout des notes d'architecture et d'installation
+- `2026-08-06` : test: ajout et vérification des scénarios de test
