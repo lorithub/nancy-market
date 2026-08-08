@@ -121,3 +121,4 @@
 - `2026-08-06` : documentss: ajout des notes d'architecture et d'installation
 - `2026-08-06` : test: ajout et vérification des scénarios de test
 - `2026-08-08` : changement: nettoyage du code et découpage des fonctions
+- `2026-08-08` : documentss: ajout des notes d'architecture et d'installation
