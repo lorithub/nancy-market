@@ -128,3 +128,4 @@
 - `2026-08-09` : style: harmonisation des couleurs et de la typographie
 - `2026-08-09` : documentss: ajout des notes d'architecture et d'installation
 - `2026-08-09` : test: ajout et vérification des scénarios de test
+- `2026-08-09` : test: validation des cas limites et gestion des erreurs
