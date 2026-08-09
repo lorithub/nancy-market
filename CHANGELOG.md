@@ -126,3 +126,4 @@
 - `2026-08-08` : test: ajout et vérification des scénarios de test
 - `2026-08-08` : changement: nettoyage du code et découpage des fonctions
 - `2026-08-09` : style: harmonisation des couleurs et de la typographie
+- `2026-08-09` : documentss: ajout des notes d'architecture et d'installation
