@@ -125,3 +125,4 @@
 - `2026-08-08` : feat: amélioration de la structure des données et des modèles
 - `2026-08-08` : test: ajout et vérification des scénarios de test
 - `2026-08-08` : changement: nettoyage du code et découpage des fonctions
+- `2026-08-09` : style: harmonisation des couleurs et de la typographie
