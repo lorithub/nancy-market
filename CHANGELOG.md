@@ -130,3 +130,4 @@
 - `2026-08-09` : test: ajout et vérification des scénarios de test
 - `2026-08-09` : test: validation des cas limites et gestion des erreurs
 - `2026-08-09` : test: validation des cas limites et gestion des erreurs
+- `2026-08-10` : test: validation des cas limites et gestion des erreurs
