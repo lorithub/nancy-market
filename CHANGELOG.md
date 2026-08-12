@@ -138,3 +138,4 @@
 - `2026-08-12` : changement: ajustement de la validation des entrées
 - `2026-08-12` : feat: intégration des composants d'interface utilisateur
 - `2026-08-12` : feat: intégration des composants d'interface utilisateur
+- `2026-08-12` : documentss: ajout des notes d'architecture et d'installation
