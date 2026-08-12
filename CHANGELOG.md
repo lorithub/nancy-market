@@ -134,3 +134,4 @@
 - `2026-08-10` : test: validation des cas limites et gestion des erreurs
 - `2026-08-10` : changement: optimisation de la logique métier et du routage
 - `2026-08-10` : documentss: ajout des notes d'architecture et d'installation
+- `2026-08-12` : test: validation des cas limites et gestion des erreurs
