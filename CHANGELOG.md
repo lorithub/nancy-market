@@ -143,3 +143,4 @@
 - `2026-08-13` : documentss: ajout des notes d'architecture et d'installation
 - `2026-08-13` : style: harmonisation des couleurs et de la typographie
 - `2026-08-13` : test: validation des cas limites et gestion des erreurs
+- `2026-08-13` : documentss: ajout des notes d'architecture et d'installation
