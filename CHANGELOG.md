@@ -150,3 +150,4 @@
 - `2026-08-18` : changement: nettoyage du code et découpage des fonctions
 - `2026-08-18` : documentss: mise à jour de la documentation technique et du README
 - `2026-08-18` : changement: optimisation de la logique métier et du routage
+- `2026-08-18` : test: ajout et vérification des scénarios de test
