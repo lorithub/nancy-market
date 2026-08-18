@@ -148,3 +148,4 @@
 - `2026-08-16` : style: harmonisation des couleurs et de la typographie
 - `2026-08-16` : test: validation des cas limites et gestion des erreurs
 - `2026-08-18` : changement: nettoyage du code et découpage des fonctions
+- `2026-08-18` : documentss: mise à jour de la documentation technique et du README
