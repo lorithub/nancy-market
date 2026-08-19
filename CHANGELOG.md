@@ -152,3 +152,4 @@
 - `2026-08-18` : changement: optimisation de la logique métier et du routage
 - `2026-08-18` : test: ajout et vérification des scénarios de test
 - `2026-08-18` : changement: optimisation de la logique métier et du routage
+- `2026-08-19` : changement: nettoyage du code et découpage des fonctions
