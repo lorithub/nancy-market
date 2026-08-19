@@ -154,3 +154,4 @@
 - `2026-08-18` : changement: optimisation de la logique métier et du routage
 - `2026-08-19` : changement: nettoyage du code et découpage des fonctions
 - `2026-08-19` : changement: optimisation de la logique métier et du routage
+- `2026-08-19` : style: amélioration de la mise en page et du rendu responsive
