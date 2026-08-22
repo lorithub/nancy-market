@@ -156,3 +156,4 @@
 - `2026-08-19` : changement: optimisation de la logique métier et du routage
 - `2026-08-19` : style: amélioration de la mise en page et du rendu responsive
 - `2026-08-22` : documentss: ajout des notes d'architecture et d'installation
+- `2026-08-22` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
