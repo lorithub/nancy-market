@@ -159,3 +159,4 @@
 - `2026-08-22` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-08-22` : changement: ajustement de la validation des entrées
 - `2026-08-24` : changement: ajustement de la validation des entrées
+- `2026-08-24` : changement: nettoyage du code et découpage des fonctions
