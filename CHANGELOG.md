@@ -162,3 +162,4 @@
 - `2026-08-24` : changement: nettoyage du code et découpage des fonctions
 - `2026-08-24` : documentss: mise à jour de la documentation technique et du README
 - `2026-08-24` : feat: amélioration de la structure des données et des modèles
+- `2026-08-24` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
