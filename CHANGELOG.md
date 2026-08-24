@@ -158,3 +158,4 @@
 - `2026-08-22` : documentss: ajout des notes d'architecture et d'installation
 - `2026-08-22` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-08-22` : changement: ajustement de la validation des entrées
+- `2026-08-24` : changement: ajustement de la validation des entrées
