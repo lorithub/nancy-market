@@ -166,3 +166,4 @@
 - `2026-08-25` : feat: intégration des composants d'interface utilisateur
 - `2026-08-25` : changement: ajustement de la validation des entrées
 - `2026-08-25` : test: ajout et vérification des scénarios de test
+- `2026-08-25` : changement: optimisation de la logique métier et du routage
