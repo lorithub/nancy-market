@@ -164,3 +164,4 @@
 - `2026-08-24` : feat: amélioration de la structure des données et des modèles
 - `2026-08-24` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-08-25` : feat: intégration des composants d'interface utilisateur
+- `2026-08-25` : changement: ajustement de la validation des entrées
