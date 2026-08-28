@@ -167,3 +167,4 @@
 - `2026-08-25` : changement: ajustement de la validation des entrées
 - `2026-08-25` : test: ajout et vérification des scénarios de test
 - `2026-08-25` : changement: optimisation de la logique métier et du routage
+- `2026-08-28` : test: ajout et vérification des scénarios de test
