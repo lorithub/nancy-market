@@ -171,3 +171,4 @@
 - `2026-08-28` : changement: optimisation de la logique métier et du routage
 - `2026-08-28` : feat: intégration des composants d'interface utilisateur
 - `2026-08-28` : style: amélioration de la mise en page et du rendu responsive
+- `2026-08-28` : style: harmonisation des couleurs et de la typographie
