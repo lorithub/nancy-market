@@ -178,3 +178,4 @@
 - `2026-08-29` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-08-29` : feat: amélioration de la structure des données et des modèles
 - `2026-09-02` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-09-02` : changement: optimisation de la logique métier et du routage
