@@ -186,3 +186,4 @@
 - `2026-09-04` : feat: intégration des composants d'interface utilisateur
 - `2026-09-04` : changement: ajustement de la validation des entrées
 - `2026-09-04` : feat: amélioration de la structure des données et des modèles
+- `2026-09-04` : changement: ajustement de la validation des entrées
