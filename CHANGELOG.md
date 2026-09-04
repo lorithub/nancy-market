@@ -183,3 +183,4 @@
 - `2026-09-02` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-09-02` : feat: amélioration de la structure des données et des modèles
 - `2026-09-04` : test: ajout et vérification des scénarios de test
+- `2026-09-04` : feat: intégration des composants d'interface utilisateur
