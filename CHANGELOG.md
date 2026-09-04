@@ -185,3 +185,4 @@
 - `2026-09-04` : test: ajout et vérification des scénarios de test
 - `2026-09-04` : feat: intégration des composants d'interface utilisateur
 - `2026-09-04` : changement: ajustement de la validation des entrées
+- `2026-09-04` : feat: amélioration de la structure des données et des modèles
