@@ -190,3 +190,4 @@
 - `2026-09-05` : changement: ajustement de la validation des entrées
 - `2026-09-05` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-09-05` : test: ajout et vérification des scénarios de test
+- `2026-09-05` : changement: nettoyage du code et découpage des fonctions
