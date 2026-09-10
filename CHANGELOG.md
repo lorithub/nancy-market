@@ -195,3 +195,4 @@
 - `2026-09-06` : style: harmonisation des couleurs et de la typographie
 - `2026-09-06` : feat: amélioration de la structure des données et des modèles
 - `2026-09-10` : test: ajout et vérification des scénarios de test
+- `2026-09-10` : feat: intégration des composants d'interface utilisateur
