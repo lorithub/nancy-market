@@ -196,3 +196,4 @@
 - `2026-09-06` : feat: amélioration de la structure des données et des modèles
 - `2026-09-10` : test: ajout et vérification des scénarios de test
 - `2026-09-10` : feat: intégration des composants d'interface utilisateur
+- `2026-09-11` : style: amélioration de la mise en page et du rendu responsive
