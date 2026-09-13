@@ -201,3 +201,4 @@
 - `2026-09-12` : test: validation des cas limites et gestion des erreurs
 - `2026-09-12` : feat: intégration des composants d'interface utilisateur
 - `2026-09-12` : test: ajout et vérification des scénarios de test
+- `2026-09-13` : changement: nettoyage du code et découpage des fonctions
