@@ -203,3 +203,4 @@
 - `2026-09-12` : test: ajout et vérification des scénarios de test
 - `2026-09-13` : changement: nettoyage du code et découpage des fonctions
 - `2026-09-13` : documentss: ajout des notes d'architecture et d'installation
+- `2026-09-13` : documentss: ajout des notes d'architecture et d'installation
