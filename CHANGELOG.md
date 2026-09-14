@@ -205,3 +205,4 @@
 - `2026-09-13` : documentss: ajout des notes d'architecture et d'installation
 - `2026-09-13` : documentss: ajout des notes d'architecture et d'installation
 - `2026-09-14` : feat: intégration des composants d'interface utilisateur
+- `2026-09-14` : style: harmonisation des couleurs et de la typographie
