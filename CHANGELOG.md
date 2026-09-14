@@ -208,3 +208,4 @@
 - `2026-09-14` : style: harmonisation des couleurs et de la typographie
 - `2026-09-14` : changement: ajustement de la validation des entrées
 - `2026-09-14` : documentss: mise à jour de la documentation technique et du README
+- `2026-09-14` : test: ajout et vérification des scénarios de test
