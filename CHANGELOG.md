@@ -213,3 +213,4 @@
 - `2026-09-15` : documentss: ajout des notes d'architecture et d'installation
 - `2026-09-16` : documentss: ajout des notes d'architecture et d'installation
 - `2026-09-16` : documentss: mise à jour de la documentation technique et du README
+- `2026-09-16` : test: ajout et vérification des scénarios de test
