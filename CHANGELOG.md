@@ -212,3 +212,4 @@
 - `2026-09-15` : feat: amélioration de la structure des données et des modèles
 - `2026-09-15` : documentss: ajout des notes d'architecture et d'installation
 - `2026-09-16` : documentss: ajout des notes d'architecture et d'installation
+- `2026-09-16` : documentss: mise à jour de la documentation technique et du README
