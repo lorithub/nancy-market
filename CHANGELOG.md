@@ -219,3 +219,4 @@
 - `2026-09-18` : changement: ajustement de la validation des entrées
 - `2026-09-18` : feat: amélioration de la structure des données et des modèles
 - `2026-09-18` : feat: amélioration de la structure des données et des modèles
+- `2026-09-19` : changement: optimisation de la logique métier et du routage
