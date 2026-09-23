@@ -230,3 +230,4 @@
 - `2026-09-22` : changement: optimisation de la logique métier et du routage
 - `2026-09-22` : changement: nettoyage du code et découpage des fonctions
 - `2026-09-23` : test: ajout et vérification des scénarios de test
+- `2026-09-23` : test: ajout et vérification des scénarios de test
