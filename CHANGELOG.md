@@ -239,3 +239,4 @@
 - `2026-09-25` : documentss: mise à jour de la documentation technique et du README
 - `2026-09-25` : changement: ajustement de la validation des entrées
 - `2026-09-26` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-09-26` : feat: intégration des composants d'interface utilisateur
