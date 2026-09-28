@@ -243,3 +243,4 @@
 - `2026-09-28` : changement: optimisation de la logique métier et du routage
 - `2026-09-28` : changement: ajustement de la validation des entrées
 - `2026-09-28` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-09-28` : style: harmonisation des couleurs et de la typographie
