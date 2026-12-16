@@ -22,3 +22,5 @@ src/
     ├── CartDrawer.jsx        # Tiroir panier + formulaire checkout WhatsApp
     ├── AdminModal.jsx        # Back-office commerçant (PIN + CRUD + Export/Import JSON)
     └── Footer.jsx            # Coordonnées boutique Cotonou & horaires
+### Formatage WhatsApp
+- Encodage UTF-8 des détails de livraison Cotonou / Calavi.
